@@ -18,7 +18,9 @@ Day 1, `Day-1_Paradigm_Shift-From_Coding_to_System_Thinking/`:
 - `04_Building_an_Agent-System_Prompt_Skill_Rule/`: `prompt.txt` (the lab prompt) and `FileManagerAgentCli/`, a single-file PHP agent that asks the model for one shell command as JSON and runs it only after the user confirms. It teaches how an agent is built and what a system prompt, skill and rule are.
 - `05_MCP/`: notes on the Model Context Protocol (empty so far).
 
-Days 2 to 4 have empty folders until their material arrives.
+Day 2, `Day-2_Domain-Driven_Design_Foundations/`: the Class 2 slides 1 to 19 as PDF and PPTX (images of the slides), the Job Matching Platform SRS case study, and the teams' `Domains.xlsx` and `Ubiquitous Language.xlsx` worksheets.
+
+Each day folder with material has a `README.md` of what was learned. Days 3 and 4 have empty folders until their material arrives.
 
 ## Working here
 

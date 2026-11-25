@@ -4,6 +4,7 @@ BRAC IT Academy, four full days, Nov 12 to Nov 29, 2026, facilitated by Shah Ali
 This folder collects what was taught so it can be taught again to the next batches.
 
 The curriculum slides for all four days are in [00_Course_Overview](00_Course_Overview/Agentic_Software_Engineering_Bootcamp_Overview.pdf).
+Each day's folder has a README with what was learned that day.
 
 | Day | Date | Topic | Folder |
 |---|---|---|---|
@@ -24,6 +25,10 @@ The curriculum slides for all four days are in [00_Course_Overview](00_Course_Ov
    Explain how an agent is built and what a system prompt, a skill and a rule are.
 5. **MCP:** [05_MCP](Day-1_Paradigm_Shift-From_Coding_to_System_Thinking/05_MCP/).
    What the Model Context Protocol is.
+
+## Day 2 material
+
+The [Day 2 README](Day-2_Domain-Driven_Design_Foundations/README.md) covers the Class 2 slides 1 to 19 (PDF and PPTX), the Job Matching Platform SRS used as the case study, and the teams' domain and Ubiquitous Language worksheets.
 
 ## Running the lab apps
 
