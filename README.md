@@ -1,6 +1,6 @@
 # Agentic Software Engineering Bootcamp
 
-BRAC IT Academy, four full days, Nov 12 to Dec 10, 2026, facilitated by Shah Ali Newaj Topu.
+BRAC IT Academy, four full days, Nov 12 to Nov 29, 2026, facilitated by Shah Ali Newaj Topu.
 This folder collects what was taught so it can be taught again to the next batches.
 
 The curriculum slides for all four days are in [00_Course_Overview](00_Course_Overview/Agentic_Software_Engineering_Bootcamp_Overview.pdf).
@@ -9,8 +9,8 @@ The curriculum slides for all four days are in [00_Course_Overview](00_Course_Ov
 |---|---|---|---|
 | 1 | Thu, Nov 12 | Paradigm Shift: From Coding to System Thinking | [Day-1](Day-1_Paradigm_Shift-From_Coding_to_System_Thinking/) |
 | 2 | Thu, Nov 19 | Domain-Driven Design Foundations | [Day-2](Day-2_Domain-Driven_Design_Foundations/) |
-| 3 | Thu, Dec 3 | Clean Architecture + DDD in Practical System Design | [Day-3](Day-3_Clean_Architecture_DDD-Practical_System_Design/) |
-| 4 | Thu, Dec 10 | Agentic Software Engineering with DDD and Clean Architecture | [Day-4](Day-4_Agentic_Software_Engineering-With_DDD_and_Clean_Architecture/) |
+| 3 | Thu, Nov 26 | Clean Architecture + DDD in Practical System Design | [Day-3](Day-3_Clean_Architecture_DDD-Practical_System_Design/) |
+| 4 | Sun, Nov 29 | Agentic Software Engineering with DDD and Clean Architecture | [Day-4](Day-4_Agentic_Software_Engineering-With_DDD_and_Clean_Architecture/) |
 
 ## Day 1 teaching order
 

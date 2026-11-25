@@ -2,7 +2,7 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-This is a learning folder for the BRAC IT Academy "Agentic Software Engineering Bootcamp" (four full days, Nov 12 to Dec 10, 2026, facilitated by Shah Ali Newaj Topu). It holds course material, not a software project. Its purpose is to keep what was learned so it can be taught to the next batches.
+This is a learning folder for the BRAC IT Academy "Agentic Software Engineering Bootcamp" (four full days, Nov 12 to Nov 29, 2026, facilitated by Shah Ali Newaj Topu). It holds course material, not a software project. Its purpose is to keep what was learned so it can be taught to the next batches.
 
 ## Layout
 
