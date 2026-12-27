@@ -16,6 +16,7 @@ Hands-on lab: use AI to discover and model the domain.
 
 | Path | What it is |
 |---|---|
+| `DDD_Overview.md` | The DDD overview: strategic design (domain, bounded contexts, context map and event map), then tactical design inside one bounded context (Matching). |
 | `AI Assisted Development BootCamp Class 2 - Slides 1-19.pdf` / `.pptx` | Slides 1 to 19 of the Class 2 deck, captured as full-screen images (the text cannot be edited). |
 | `00_Case_Study/Copy of Annex-A-Detailed-Software-Requirements-Specification-SRS.pdf` | The case study: the SRS for an AI-Driven Job Matching Platform (job seekers, employers, job posting, recommendation engines, integrations, reporting, notifications). Requirements are numbered `FR-xx`. |
 | `01_Identify_Domains/Domains.xlsx` | Hands-On 1 results, one sheet per team: the SRS split into core, supporting and generic subdomains. |
@@ -87,5 +88,6 @@ Tactical design decides *how* things are built inside a bounded context (entitie
 2. The key terms, and strategic vs tactical design (slides 11 and 12).
 3. Domain types, then Hands-On 1: give teams the SRS and have them identify the core, supporting and generic subdomains with AI's help.
 4. Ubiquitous Language, then have teams build a glossary from the SRS.
+5. The DDD overview (`DDD_Overview.md`): strategic design from domain to event map, then tactical design inside one bounded context.
 
 Not captured yet: the deck beyond slide 19, which covers the rest of strategic design and modeling domain behavior.
