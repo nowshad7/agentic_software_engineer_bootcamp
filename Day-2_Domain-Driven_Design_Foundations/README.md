@@ -14,12 +14,12 @@ Hands-on lab: use AI to discover and model the domain.
 
 ## Material in this folder
 
-| File | What it is |
+| Path | What it is |
 |---|---|
 | `AI Assisted Development BootCamp Class 2 - Slides 1-19.pdf` / `.pptx` | Slides 1 to 19 of the Class 2 deck, captured as full-screen images (the text cannot be edited). |
-| `Copy of Annex-A-Detailed-Software-Requirements-Specification-SRS.pdf` | The case study: the SRS for an AI-Driven Job Matching Platform (job seekers, employers, job posting, recommendation engines, integrations, reporting, notifications). Requirements are numbered `FR-xx`. |
-| `Domains.xlsx` | Hands-On 1 results, one sheet per team: the SRS split into core, supporting and generic subdomains. |
-| `Ubiquitous Language.xlsx` | One sheet per team: a glossary of domain terms from the SRS, with each term's meaning and its source requirement. |
+| `00_Case_Study/Copy of Annex-A-Detailed-Software-Requirements-Specification-SRS.pdf` | The case study: the SRS for an AI-Driven Job Matching Platform (job seekers, employers, job posting, recommendation engines, integrations, reporting, notifications). Requirements are numbered `FR-xx`. |
+| `01_Identify_Domains/Domains.xlsx` | Hands-On 1 results, one sheet per team: the SRS split into core, supporting and generic subdomains. |
+| `02_Ubiquitous_Language/Ubiquitous Language.xlsx` | One sheet per team: a glossary of domain terms from the SRS, with each term's meaning and its source requirement. |
 
 ## What was learned
 
@@ -64,7 +64,7 @@ Tactical design decides *how* things are built inside a bounded context (entitie
   - **Supporting subdomain:** helps the core but is not unique.
   - **Generic subdomain:** common functionality such as payments and logging.
   - Example from an online learning platform: Course Management is core, Instructor Scheduling is supporting, and Authentication & Billing is generic.
-- **Hands-On 1, Identify Domains:** teams classified the Job Matching SRS (see `Domains.xlsx`).
+- **Hands-On 1, Identify Domains:** teams classified the Job Matching SRS (see `01_Identify_Domains/Domains.xlsx`).
   Typical result: AI Job Matching & Recommendation is core; Job Management, Profiles, Taxonomy and Integration are supporting; and Identity & Access, Notification, Reporting and Content Management are generic.
   Teams used AI to discuss and agree on their domain lists.
 - **Ubiquitous Language:** one shared language between developers and domain experts, used in code, docs, tests and conversations.
@@ -79,7 +79,7 @@ Tactical design decides *how* things are built inside a bounded context (entitie
   | "Add Item to Cart" | `InsertLineItem(int id)` | `AddProductToCart(ProductId)` |
   | "Place Order" | `ConfirmPurchase()` | `PlaceOrder()` |
 
-  Teams then built a Ubiquitous Language glossary for the Job Matching platform (see `Ubiquitous Language.xlsx`).
+  Teams then built a Ubiquitous Language glossary for the Job Matching platform (see `02_Ubiquitous_Language/Ubiquitous Language.xlsx`).
 
 ## Teaching order for the next batch
 
