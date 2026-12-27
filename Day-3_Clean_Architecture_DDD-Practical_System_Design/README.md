@@ -31,4 +31,4 @@ The case study is the same Job Matching Platform SRS as Day 2. Each folder build
 3. **Event storming:** commands, events and policies across the contexts, the hotspots and the end-to-end flows (`03_Event_Storming/`).
 4. **Technical design:** for each Bounded Context, the Clean Architecture layers, the domain model inside them, and its commands, queries and events (`04_Technical_Design/`).
 
-The build pipeline in `../Agentic Setup/` takes this design as its input (Day 4 material).
+The build pipeline in [Day 4's `Agentic_Setup/`](../Day-4_Agentic_Software_Engineering-With_DDD_and_Clean_Architecture/Agentic_Setup/README.md) takes this design as its input.

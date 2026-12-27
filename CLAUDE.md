@@ -18,13 +18,13 @@ Day 1, `Day-1_Paradigm_Shift-From_Coding_to_System_Thinking/`:
 - `04_Building_an_Agent-System_Prompt_Skill_Rule/`: `prompt.txt` (the lab prompt) and `FileManagerAgentCli/`, a single-file PHP agent that asks the model for one shell command as JSON and runs it only after the user confirms. It teaches how an agent is built and what a system prompt, skill and rule are.
 - `05_MCP/`: notes on the Model Context Protocol (empty so far).
 
-Day 2, `Day-2_Domain-Driven_Design_Foundations/`: the Class 2 slides 1 to 19 as PDF and PPTX (images of the slides) at the top, then `00_Case_Study/` (the Job Matching Platform SRS), `01_Identify_Domains/Domains.xlsx` and `02_Ubiquitous_Language/Ubiquitous Language.xlsx`.
+Day 2, `Day-2_Domain-Driven_Design_Foundations/`: the Class 2 slides 1 to 19 as PDF and PPTX (images of the slides) at the top, then `00_Case_Study/` (the Job Matching Platform SRS), `01_Identify_Domains/Domains.xlsx`, `02_Ubiquitous_Language/Ubiquitous Language.xlsx` and `DDD_Overview.md` (strategic design, then tactical design inside one bounded context).
 
 Day 3, `Day-3_Clean_Architecture_DDD-Practical_System_Design/`: `00_Case_Study/` (the same SRS), `01_Context_Map/` (20 Bounded Contexts in 15 Domains), `02_User_Stories/` (174 stories, one folder per Bounded Context), `03_Event_Storming/` (events, policies, hotspots and flows) and `04_Technical_Design/` (one Clean Architecture design per Bounded Context, plus the shared conventions README). The files link to each other by relative path, so a renamed folder breaks links.
 
-`Agentic Setup/` holds a multi-agent build pipeline for the Day 3 design. Its `vault-generator/` reads the Day 3 folders by name; re-run it after renaming them.
+Day 4, `Day-4_Agentic_Software_Engineering-With_DDD_and_Clean_Architecture/`: `Agentic_Setup/`, a multi-agent build pipeline for the Day 3 design (the agentic orchestration example). Its `vault-generator/` reads the Day 3 folders by name, two levels up; re-run it after renaming them.
 
-Each day folder with material has a `README.md` of what was learned. Day 4 has an empty folder until its material arrives.
+Each day folder with material has a `README.md` of what was learned.
 
 ## Working here
 

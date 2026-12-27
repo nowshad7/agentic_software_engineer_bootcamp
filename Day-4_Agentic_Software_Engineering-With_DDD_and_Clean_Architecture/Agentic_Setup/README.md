@@ -11,7 +11,7 @@ services) with tests written first and checked by scripts.
 | `Project Setup/` | `PROJECT_ROOT`: the project being built. The agents write `build/`, `src/`, `tests/` and `scripts/` here |
 | `Project Setup/Vault/Handover_Packages/` | `00-Shared-Foundations.md` and `BC-01` … `BC-20`, one package per Bounded Context |
 | `Project Setup/Vault/Stories/` | `Context_Map.md`, `Event_Catalog.md`, `BC_Mapping.md`, `Stories_Index.md` and the 174 `US-*.md` stories |
-| `vault-generator/` | Builds the Vault from `../Day-3_Clean_Architecture_DDD-Practical_System_Design/` |
+| `vault-generator/` | Builds the Vault from `../../Day-3_Clean_Architecture_DDD-Practical_System_Design/` |
 
 ## Regenerate the Vault
 
