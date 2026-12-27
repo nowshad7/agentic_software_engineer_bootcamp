@@ -1,6 +1,6 @@
 """Generate the build pipeline's Vault from the Day 3 design material.
 
-Reads (unchanged): ../Day-3_Clean_Architecture_DDD-Practical_System_Design/
+Reads (unchanged): ../../Day-3_Clean_Architecture_DDD-Practical_System_Design/
   04_Technical_Design/README.md and */Technical Design.md, 01_Context_Map/Bounded Contexts.md,
   03_Event_Storming/Event Storming.md, 02_User_Stories/**.
 Writes: Project Setup/Vault/Handover_Packages/ and Project Setup/Vault/Stories/.
@@ -15,7 +15,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DAY3 = ROOT.parent / "Day-3_Clean_Architecture_DDD-Practical_System_Design"
+DAY3 = ROOT.parent.parent / "Day-3_Clean_Architecture_DDD-Practical_System_Design"
 DESIGNS = DAY3 / "04_Technical_Design"
 STORIES = DAY3 / "02_User_Stories"
 VAULT = ROOT / "Project Setup" / "Vault"
