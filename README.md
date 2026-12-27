@@ -28,7 +28,11 @@ Each day's folder has a README with what was learned that day.
 
 ## Day 2 material
 
-The [Day 2 README](Day-2_Domain-Driven_Design_Foundations/README.md) covers the Class 2 slides 1 to 19 (PDF and PPTX), the Job Matching Platform SRS used as the case study, and the teams' domain and Ubiquitous Language worksheets.
+The [Day 2 README](Day-2_Domain-Driven_Design_Foundations/README.md) covers the Class 2 slides 1 to 19 (PDF and PPTX), the Job Matching Platform SRS used as the case study (`00_Case_Study/`), and the teams' domain (`01_Identify_Domains/`) and Ubiquitous Language (`02_Ubiquitous_Language/`) worksheets.
+
+## Day 3 material
+
+The [Day 3 README](Day-3_Clean_Architecture_DDD-Practical_System_Design/README.md) covers the same SRS taken from domain model to clean architecture, in order: the context map (`01_Context_Map/`), the user stories (`02_User_Stories/`), the event storming (`03_Event_Storming/`) and one technical design per Bounded Context (`04_Technical_Design/`).
 
 ## Running the lab apps
 

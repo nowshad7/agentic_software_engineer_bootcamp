@@ -1,0 +1,332 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="bc" name="Bounded Contexts">
+    <mxGraphModel dx="2020" dy="1304" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;fontSize=20;fontStyle=1;fontFamily=Arial;align=left;" value="Bounded Contexts and Context Map - AI-Driven Job Matching Platform (SRS Annex A)" vertex="1">
+          <mxGeometry height="40" width="900" x="40" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" parent="1" style="swimlane;html=1;rounded=1;whiteSpace=wrap;startSize=40;fillColor=#F8CBAD;strokeColor=#C55A11;fontFamily=Arial;fontStyle=1;fontSize=12;swimlaneFillColor=#FFFFFF;" value="AI Job Matching &amp; Recommendation&lt;br&gt;&lt;i&gt;Core domain&lt;/i&gt;" vertex="1">
+          <mxGeometry height="280" width="250" x="40" y="80" as="geometry" />
+        </mxCell>
+        <UserObject label="Matching" tooltip="Calculates the match score between each job seeker and each job, ranks both directions, applies the minimum threshold and builds the top-N shortlist per job. | SRS: FR-70 to FR-72, FR-75 to FR-78" id="c4">
+          <mxCell parent="c3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#C55A11;strokeWidth=2;fontFamily=Arial;fontSize=12;fontStyle=1;" vertex="1">
+            <mxGeometry height="60" width="220" x="15" y="55" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Recommendation" tooltip="Personalised job recommendations for job seekers and candidate recommendations for employers, using collaborative and content-based filtering, privacy-aware. | SRS: FR-85 to FR-96; FR-63 (recommended jobs on login); FR-151 (weekly recommendations content)" id="c5">
+          <mxCell parent="c3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#C55A11;strokeWidth=2;fontFamily=Arial;fontSize=12;fontStyle=1;" vertex="1">
+            <mxGeometry height="60" width="220" x="15" y="130" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Document Intelligence (CV &amp; Job Ad Analysis)" tooltip="Parses CVs (Arabic and English) and analyses job descriptions with NLP; extracts structured data, standardises skills against the taxonomy, gives confidence scores and lets users correct results. | SRS: FR-05, FR-73, FR-74, FR-79 to FR-84" id="c6">
+          <mxCell parent="c3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#C55A11;strokeWidth=2;fontFamily=Arial;fontSize=12;fontStyle=1;" vertex="1">
+            <mxGeometry height="60" width="220" x="15" y="205" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="c7" parent="1" style="swimlane;html=1;rounded=1;whiteSpace=wrap;startSize=40;fillColor=#FFF2CC;strokeColor=#BF9000;fontFamily=Arial;fontStyle=1;fontSize=12;swimlaneFillColor=#FFFFFF;" value="Job Seeker Profile&lt;br&gt;&lt;i&gt;Supporting domain&lt;/i&gt;" vertex="1">
+          <mxGeometry height="130" width="250" x="40" y="420" as="geometry" />
+        </mxCell>
+        <UserObject label="Job Seeker Profile" tooltip="Self-registration and three-level onboarding, CV upload, stepwise profile building, preferences, privacy and visibility, public profile URL / QR code, supplementary documents, deactivation and deletion. | SRS: FR-01, FR-03, FR-04, FR-06 to FR-12" id="c8">
+          <mxCell parent="c7" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#BF9000;strokeWidth=2;fontFamily=Arial;fontSize=12;fontStyle=1;" vertex="1">
+            <mxGeometry height="60" width="220" x="15" y="55" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="c9" parent="1" style="swimlane;html=1;rounded=1;whiteSpace=wrap;startSize=40;fillColor=#FFF2CC;strokeColor=#BF9000;fontFamily=Arial;fontStyle=1;fontSize=12;swimlaneFillColor=#FFFFFF;" value="Employer Management &amp; Verification&lt;br&gt;&lt;i&gt;Supporting domain&lt;/i&gt;" vertex="1">
+          <mxGeometry height="205" width="250" x="330" y="420" as="geometry" />
+        </mxCell>
+        <UserObject label="Employer Account &amp; Company Profile" tooltip="Stepwise employer registration, company profile page, logo, images and documents, and the employer dashboard (postings, matched job seekers, shortlists, metrics). | SRS: FR-13, FR-18 to FR-21" id="c10">
+          <mxCell parent="c9" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#BF9000;strokeWidth=2;fontFamily=Arial;fontSize=12;fontStyle=1;" vertex="1">
+            <mxGeometry height="60" width="220" x="15" y="55" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Employer Verification" tooltip="Verifies employers automatically against government records (registration number, VAT number, mobile) with MoL manual verification as fallback; grants the Verified Employer badge. | SRS: FR-15 to FR-17" id="c11">
+          <mxCell parent="c9" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#BF9000;strokeWidth=2;fontFamily=Arial;fontSize=12;fontStyle=1;" vertex="1">
+            <mxGeometry height="60" width="220" x="15" y="130" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="c12" parent="1" style="swimlane;html=1;rounded=1;whiteSpace=wrap;startSize=40;fillColor=#FFF2CC;strokeColor=#BF9000;fontFamily=Arial;fontStyle=1;fontSize=12;swimlaneFillColor=#FFFFFF;" value="Job Posting &amp; Discovery&lt;br&gt;&lt;i&gt;Supporting domain&lt;/i&gt;" vertex="1">
+          <mxGeometry height="205" width="250" x="620" y="420" as="geometry" />
+        </mxCell>
+        <UserObject label="Job Posting" tooltip="Structured job creation in Schema.org JobPosting form, editing, visibility (public, private, targeted), deadlines with auto-close, expiry and renewal, and status lifecycle with history. | SRS: FR-54 to FR-58, FR-67 to FR-69" id="c13">
+          <mxCell parent="c12" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#BF9000;strokeWidth=2;fontFamily=Arial;fontSize=12;fontStyle=1;" vertex="1">
+            <mxGeometry height="60" width="220" x="15" y="55" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Job Search &amp; Discovery" tooltip="Basic, advanced and semantic job search with filters, relevance ranking and sorting, favourites / Interested List, and saved searches with alerts. | SRS: FR-59 to FR-66" id="c14">
+          <mxCell parent="c12" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#BF9000;strokeWidth=2;fontFamily=Arial;fontSize=12;fontStyle=1;" vertex="1">
+            <mxGeometry height="60" width="220" x="15" y="130" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="c15" parent="1" style="swimlane;html=1;rounded=1;whiteSpace=wrap;startSize=40;fillColor=#FFF2CC;strokeColor=#BF9000;fontFamily=Arial;fontStyle=1;fontSize=12;swimlaneFillColor=#FFFFFF;" value="External Job Source Integration&lt;br&gt;&lt;i&gt;Supporting domain&lt;/i&gt;" vertex="1">
+          <mxGeometry height="130" width="250" x="910" y="420" as="geometry" />
+        </mxCell>
+        <UserObject label="Partner Job Integration" tooltip="Onboards external job sites, receives jobs by push API and imports by pull, maps and transforms their data to the platform schema, syncs updates, keeps sync logs and dashboards, and tags each job with its source and backlink. | SRS: FR-22, FR-24 to FR-36, FR-97 to FR-103" id="c16">
+          <mxCell parent="c15" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#BF9000;strokeWidth=2;fontFamily=Arial;fontSize=12;fontStyle=1;" vertex="1">
+            <mxGeometry height="60" width="220" x="15" y="55" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="c17" parent="1" style="swimlane;html=1;rounded=1;whiteSpace=wrap;startSize=40;fillColor=#FFF2CC;strokeColor=#BF9000;fontFamily=Arial;fontStyle=1;fontSize=12;swimlaneFillColor=#FFFFFF;" value="Government Data Integration&lt;br&gt;&lt;i&gt;Supporting domain&lt;/i&gt;" vertex="1">
+          <mxGeometry height="130" width="250" x="1200" y="420" as="geometry" />
+        </mxCell>
+        <UserObject label="Government Data Gateway" tooltip="Adapters to MoL, PEF, government ID and educational institution systems for identity, credential and employer verification and data enrichment, with an audit trail of every exchange and privacy rules. | SRS: FR-104 to FR-109" id="c18">
+          <mxCell parent="c17" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#BF9000;strokeWidth=2;fontFamily=Arial;fontSize=12;fontStyle=1;" vertex="1">
+            <mxGeometry height="60" width="220" x="15" y="55" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="c19" parent="1" style="swimlane;html=1;rounded=1;whiteSpace=wrap;startSize=40;fillColor=#FFF2CC;strokeColor=#BF9000;fontFamily=Arial;fontStyle=1;fontSize=12;swimlaneFillColor=#FFFFFF;" value="Skills &amp; Occupation Taxonomy&lt;br&gt;&lt;i&gt;Supporting domain&lt;/i&gt;" vertex="1">
+          <mxGeometry height="130" width="250" x="1490" y="420" as="geometry" />
+        </mxCell>
+        <UserObject label="Skills &amp; Occupation Taxonomy" tooltip="Curated Arabic/English vocabularies (skills, occupations, education levels, training programmes, job categories) and platform constants that all contexts code their data against. | SRS: FR-43, FR-44, FR-56" id="c20">
+          <mxCell parent="c19" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#BF9000;strokeWidth=2;fontFamily=Arial;fontSize=12;fontStyle=1;" vertex="1">
+            <mxGeometry height="60" width="220" x="15" y="55" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="c21" parent="1" style="swimlane;html=1;rounded=1;whiteSpace=wrap;startSize=40;fillColor=#FFF2CC;strokeColor=#BF9000;fontFamily=Arial;fontStyle=1;fontSize=12;swimlaneFillColor=#FFFFFF;" value="Labour Market Intelligence&lt;br&gt;&lt;i&gt;Supporting domain&lt;/i&gt;" vertex="1">
+          <mxGeometry height="205" width="250" x="1780" y="420" as="geometry" />
+        </mxCell>
+        <UserObject label="Activity Tracking" tooltip="Records job seeker and employer activity (profile views, searches, applications, postings, candidate searches) with retention rules, and feeds the live MoL dashboard. | SRS: FR-115 to FR-119" id="c22">
+          <mxCell parent="c21" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#BF9000;strokeWidth=2;fontFamily=Arial;fontSize=12;fontStyle=1;" vertex="1">
+            <mxGeometry height="60" width="220" x="15" y="55" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Labour Market Analytics" tooltip="Employment statistics and labour market insight: posting trends, application and hiring rates, time-to-fill, sector demand and supply, skill gaps, geography, salary ranges, outcomes, periodic government reports. | SRS: FR-46, FR-120 to FR-127" id="c23">
+          <mxCell parent="c21" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#BF9000;strokeWidth=2;fontFamily=Arial;fontSize=12;fontStyle=1;" vertex="1">
+            <mxGeometry height="60" width="220" x="15" y="130" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="c24" parent="1" style="swimlane;html=1;rounded=1;whiteSpace=wrap;startSize=40;fillColor=#FFF2CC;strokeColor=#BF9000;fontFamily=Arial;fontStyle=1;fontSize=12;swimlaneFillColor=#FFFFFF;" value="Platform Administration&lt;br&gt;&lt;i&gt;Supporting domain&lt;/i&gt;" vertex="1">
+          <mxGeometry height="130" width="250" x="2070" y="420" as="geometry" />
+        </mxCell>
+        <UserObject label="Administration &amp; Moderation" tooltip="Administrator management of job seekers, employers and job offerings: approve, ban, deactivate, reset credentials, account recovery support, pending employer approval, job moderation, system settings, admin audit log. | SRS: FR-37 to FR-42, FR-45" id="c25">
+          <mxCell parent="c24" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#BF9000;strokeWidth=2;fontFamily=Arial;fontSize=12;fontStyle=1;" vertex="1">
+            <mxGeometry height="60" width="220" x="15" y="55" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="c26" parent="1" style="swimlane;html=1;rounded=1;whiteSpace=wrap;startSize=40;fillColor=#E2EFDA;strokeColor=#548235;fontFamily=Arial;fontStyle=1;fontSize=12;swimlaneFillColor=#FFFFFF;" value="Identity &amp; Access Management&lt;br&gt;&lt;i&gt;Generic domain&lt;/i&gt;" vertex="1">
+          <mxGeometry height="130" width="250" x="40" y="685" as="geometry" />
+        </mxCell>
+        <UserObject label="Identity &amp; Access" tooltip="User accounts and sign-in: mobile and OTP activation, email verification, MFA, password policy, role-based access control, sessions and access logs. | SRS: FR-02, FR-14, FR-49 to FR-53" id="c27">
+          <mxCell parent="c26" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#548235;strokeWidth=2;fontFamily=Arial;fontSize=12;fontStyle=1;" vertex="1">
+            <mxGeometry height="60" width="220" x="15" y="55" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="c28" parent="1" style="swimlane;html=1;rounded=1;whiteSpace=wrap;startSize=40;fillColor=#E2EFDA;strokeColor=#548235;fontFamily=Arial;fontStyle=1;fontSize=12;swimlaneFillColor=#FFFFFF;" value="API Management&lt;br&gt;&lt;i&gt;Generic domain&lt;/i&gt;" vertex="1">
+          <mxGeometry height="130" width="250" x="330" y="685" as="geometry" />
+        </mxCell>
+        <UserObject label="Partner API Access" tooltip="Partner API keys or tokens with IP whitelisting, usage limits and expiry; OAuth 2.0; REST/JSON standards; Swagger documentation and testing tools; API versioning. | SRS: FR-23, FR-110 to FR-114" id="c29">
+          <mxCell parent="c28" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#548235;strokeWidth=2;fontFamily=Arial;fontSize=12;fontStyle=1;" vertex="1">
+            <mxGeometry height="60" width="220" x="15" y="55" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="c30" parent="1" style="swimlane;html=1;rounded=1;whiteSpace=wrap;startSize=40;fillColor=#E2EFDA;strokeColor=#548235;fontFamily=Arial;fontStyle=1;fontSize=12;swimlaneFillColor=#FFFFFF;" value="Notification&lt;br&gt;&lt;i&gt;Generic domain&lt;/i&gt;" vertex="1">
+          <mxGeometry height="130" width="250" x="620" y="685" as="geometry" />
+        </mxCell>
+        <UserObject label="Notification" tooltip="Sends email, in-app and SMS notifications from templates; user preferences and opt-in; immediate or digest delivery; notification centre and history; delivery tracking; anti-spam and telecom compliance. | SRS: FR-143 to FR-150, FR-152 to FR-160" id="c31">
+          <mxCell parent="c30" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#548235;strokeWidth=2;fontFamily=Arial;fontSize=12;fontStyle=1;" vertex="1">
+            <mxGeometry height="60" width="220" x="15" y="55" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="c32" parent="1" style="swimlane;html=1;rounded=1;whiteSpace=wrap;startSize=40;fillColor=#E2EFDA;strokeColor=#548235;fontFamily=Arial;fontStyle=1;fontSize=12;swimlaneFillColor=#FFFFFF;" value="Content Management&lt;br&gt;&lt;i&gt;Generic domain&lt;/i&gt;" vertex="1">
+          <mxGeometry height="130" width="250" x="910" y="685" as="geometry" />
+        </mxCell>
+        <UserObject label="Content &amp; Help Center" tooltip="News and updates, FAQ and help centre organised by topic and role, laws and contract-type regulations library, context-sensitive help, guided tours, multimedia help and feedback. | SRS: FR-161 to FR-174" id="c33">
+          <mxCell parent="c32" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#548235;strokeWidth=2;fontFamily=Arial;fontSize=12;fontStyle=1;" vertex="1">
+            <mxGeometry height="60" width="220" x="15" y="55" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="c34" parent="1" style="swimlane;html=1;rounded=1;whiteSpace=wrap;startSize=40;fillColor=#E2EFDA;strokeColor=#548235;fontFamily=Arial;fontStyle=1;fontSize=12;swimlaneFillColor=#FFFFFF;" value="Reporting &amp; BI Tooling&lt;br&gt;&lt;i&gt;Generic domain&lt;/i&gt;" vertex="1">
+          <mxGeometry height="130" width="250" x="1200" y="685" as="geometry" />
+        </mxCell>
+        <UserObject label="Report Builder" tooltip="Report templates with parameters, report builder, saved report library, scheduled distribution, export (PDF, Excel, CSV), role-based report access and Power BI integration. | SRS: FR-135 to FR-142" id="c35">
+          <mxCell parent="c34" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#548235;strokeWidth=2;fontFamily=Arial;fontSize=12;fontStyle=1;" vertex="1">
+            <mxGeometry height="60" width="220" x="15" y="55" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="c36" parent="1" style="swimlane;html=1;rounded=1;whiteSpace=wrap;startSize=40;fillColor=#E2EFDA;strokeColor=#548235;fontFamily=Arial;fontStyle=1;fontSize=12;swimlaneFillColor=#FFFFFF;" value="Platform Monitoring&lt;br&gt;&lt;i&gt;Generic domain&lt;/i&gt;" vertex="1">
+          <mxGeometry height="130" width="250" x="1490" y="685" as="geometry" />
+        </mxCell>
+        <UserObject label="System Performance Monitoring" tooltip="Monitors technical and usage metrics (response times, errors, peak times, engagement) and matching quality metrics; admin health dashboards, alerts and historical trends. | SRS: FR-128 to FR-134" id="c37">
+          <mxCell parent="c36" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#548235;strokeWidth=2;fontFamily=Arial;fontSize=12;fontStyle=1;" vertex="1">
+            <mxGeometry height="60" width="220" x="15" y="55" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="c38" edge="1" parent="1" source="c20" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontFamily=Arial;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#595959;" target="c6" value="Published Language (shared kernel of terms)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c39" edge="1" parent="1" source="c20" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontFamily=Arial;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#595959;" target="c13" value="Published Language">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c40" edge="1" parent="1" source="c20" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontFamily=Arial;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#595959;" target="c8" value="Published Language">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c41" edge="1" parent="1" source="c6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontFamily=Arial;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#595959;" target="c8" value="Customer / Supplier">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c42" edge="1" parent="1" source="c8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontFamily=Arial;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#595959;" target="c4" value="Customer / Supplier">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c43" edge="1" parent="1" source="c13" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontFamily=Arial;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#595959;" target="c4" value="Customer / Supplier">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c44" edge="1" parent="1" source="c6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontFamily=Arial;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#595959;" target="c4" value="Customer / Supplier">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c45" edge="1" parent="1" source="c4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontFamily=Arial;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#595959;" target="c5" value="Customer / Supplier">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c46" edge="1" parent="1" source="c22" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontFamily=Arial;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#595959;" target="c5" value="Customer / Supplier">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c47" edge="1" parent="1" source="c5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontFamily=Arial;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#595959;" target="c14" value="Customer / Supplier">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c48" edge="1" parent="1" source="c5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontFamily=Arial;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#595959;" target="c10" value="Customer / Supplier">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c49" edge="1" parent="1" source="c16" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontFamily=Arial;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#595959;" target="c13" value="Anti-Corruption Layer">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c50" edge="1" parent="1" source="c29" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontFamily=Arial;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#595959;" target="c16" value="Open Host Service">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c51" edge="1" parent="1" source="c18" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontFamily=Arial;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#595959;" target="c11" value="Anti-Corruption Layer">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c52" edge="1" parent="1" source="c18" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontFamily=Arial;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#595959;" target="c8" value="Anti-Corruption Layer">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c53" edge="1" parent="1" source="c8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontFamily=Arial;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#595959;" target="c22" value="Domain events">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c54" edge="1" parent="1" source="c14" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontFamily=Arial;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#595959;" target="c22" value="Domain events">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c55" edge="1" parent="1" source="c22" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontFamily=Arial;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#595959;" target="c23" value="Customer / Supplier">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c56" edge="1" parent="1" source="c23" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontFamily=Arial;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#595959;" target="c35" value="Customer / Supplier">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c57" edge="1" parent="1" source="c25" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontFamily=Arial;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#595959;" target="c13" value="Customer / Supplier">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c58" edge="1" parent="1" source="c25" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontFamily=Arial;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#595959;" target="c11" value="Customer / Supplier">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c59" edge="1" parent="1" source="c4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;fontFamily=Arial;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#595959;" target="c37" value="Domain events">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontFamily=Arial;fontSize=12;strokeColor=#BFBFBF;fillColor=#F2F2F2;spacing=10;" value="&lt;b&gt;Legend&lt;/b&gt;&lt;br&gt;Large box = Domain (subdomain), colour = type: Core (orange), Supporting (yellow), Generic (green).&lt;br&gt;Small box = Bounded Context. Arrow = upstream to downstream, labelled with the DDD relationship pattern.&lt;br&gt;Hover a context for its responsibility and SRS requirements.&lt;br&gt;&lt;br&gt;&lt;b&gt;Cross-cutting (not drawn as arrows)&lt;/b&gt;&lt;br&gt;Identity &amp; Access -&gt; All contexts: Open Host Service / Conformist&lt;br&gt;All domain contexts -&gt; Notification: Domain events -&gt; Open Host Service" vertex="1">
+          <mxGeometry height="170" width="900" x="40" y="875" as="geometry" />
+        </mxCell>
+        <UserObject label="" mermaidData="{&#xa;  &quot;data&quot;: &quot;flowchart TD\n  A[Identity and Access]\n  B[Job Seeker Profile]\n  C[Employer Account and Company Profile]\n  D[Employer Verification]\n  E[Job Posting]\n  F[Job Search and Discovery]\n  G[Matching]\n  H[Recommendation]\n  I[Document Intelligence&lt;br&gt;CV and Job Ad Analysis]\n  J[Partner Job Integration]\n  K[Government Data Gateway]\n  L[Skills and Occupation Taxonomy]\n  M[Activity Tracking]\n  N[Labour Market Analytics]\n  O[Administration and Moderation]\n  P[Partner API Access]\n  Q[Notification]\n  R[Content and Help Center]\n  S[Report Builder]\n  T[System Performance Monitoring]\n\n  A --&gt; B\n  A --&gt; C\n  A --&gt; O\n  A --&gt; P\n  B --&gt; I\n  C --&gt; D\n  C --&gt; E\n  E --&gt; F\n  E --&gt; J\n  F --&gt; G\n  B --&gt; G\n  G --&gt; H\n  I --&gt; G\n  L --&gt; I\n  L --&gt; G\n  J --&gt; K\n  K --&gt; L\n  B --&gt; M\n  C --&gt; M\n  E --&gt; M\n  F --&gt; M\n  G --&gt; M\n  M --&gt; N\n  N --&gt; S\n  M --&gt; S\n  Q --&gt; B\n  Q --&gt; C\n  Q --&gt; E\n  R --&gt; B\n  R --&gt; C\n  O --&gt; E\n  O --&gt; B\n  P --&gt; J\n  P --&gt; K\n  T --&gt; O&quot;,&#xa;  &quot;config&quot;: null,&#xa;  &quot;version&quot;: &quot;12&quot;&#xa;}" id="qWvVvFhyC7Jdc5NmHPcc-1">
+          <mxCell connectable="0" parent="1" style="group;transparentBounds=1;editIcon=1;lockedGroup=0;groupPadding=10;" vertex="1">
+            <mxGeometry as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Identity and Access" mermaidId="n:A" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Identity and Access" id="qWvVvFhyC7Jdc5NmHPcc-2">
+          <mxCell parent="qWvVvFhyC7Jdc5NmHPcc-1" style="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;labelWidth=120;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="67" width="152" x="640" y="1100" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Job Seeker Profile" mermaidId="n:B" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Job Seeker Profile" id="qWvVvFhyC7Jdc5NmHPcc-3">
+          <mxCell parent="qWvVvFhyC7Jdc5NmHPcc-1" style="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;labelWidth=120;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="67" width="152" x="263" y="1493" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Employer Account and Company Profile" mermaidId="n:C" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Employer Account and Company Profile" id="qWvVvFhyC7Jdc5NmHPcc-4">
+          <mxCell parent="qWvVvFhyC7Jdc5NmHPcc-1" style="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;labelWidth=120;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="87" width="152" x="71" y="1310" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Employer Verification" mermaidId="n:D" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Employer Verification" id="qWvVvFhyC7Jdc5NmHPcc-5">
+          <mxCell parent="qWvVvFhyC7Jdc5NmHPcc-1" style="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;labelWidth=120;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="67" width="152" x="71" y="1493" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Job Posting" mermaidId="n:E" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Job Posting" id="qWvVvFhyC7Jdc5NmHPcc-6">
+          <mxCell parent="qWvVvFhyC7Jdc5NmHPcc-1" style="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="45" width="152" x="556" y="1330" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Job Search and Discovery" mermaidId="n:F" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Job Search and Discovery" id="qWvVvFhyC7Jdc5NmHPcc-7">
+          <mxCell parent="qWvVvFhyC7Jdc5NmHPcc-1" style="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;labelWidth=120;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="67" width="152" x="280" y="1670.5" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Matching" mermaidId="n:G" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Matching" id="qWvVvFhyC7Jdc5NmHPcc-8">
+          <mxCell parent="qWvVvFhyC7Jdc5NmHPcc-1" style="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="45" width="152" x="80" y="1830" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Recommendation" mermaidId="n:H" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Recommendation" id="qWvVvFhyC7Jdc5NmHPcc-9">
+          <mxCell parent="qWvVvFhyC7Jdc5NmHPcc-1" style="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="45" width="152" x="320" y="1830" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Document Intelligence&#xa;CV and Job Ad Analysis" mermaidId="n:I" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Document Intelligence&#xa;CV and Job Ad Analysis" id="qWvVvFhyC7Jdc5NmHPcc-10">
+          <mxCell parent="qWvVvFhyC7Jdc5NmHPcc-1" style="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;labelWidth=120;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="108" width="152" x="71" y="1650" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Partner Job Integration" mermaidId="n:J" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Partner Job Integration" id="qWvVvFhyC7Jdc5NmHPcc-11">
+          <mxCell parent="qWvVvFhyC7Jdc5NmHPcc-1" style="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;labelWidth=120;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="67" width="152" x="556" y="1426" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Government Data Gateway" mermaidId="n:K" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Government Data Gateway" id="qWvVvFhyC7Jdc5NmHPcc-12">
+          <mxCell parent="qWvVvFhyC7Jdc5NmHPcc-1" style="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;labelWidth=120;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="67" width="152" x="757" y="1426" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Skills and Occupation Taxonomy" mermaidId="n:L" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Skills and Occupation Taxonomy" id="qWvVvFhyC7Jdc5NmHPcc-13">
+          <mxCell parent="qWvVvFhyC7Jdc5NmHPcc-1" style="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;labelWidth=120;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="87" width="152" x="640" y="1560" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Activity Tracking" mermaidId="n:M" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Activity Tracking" id="qWvVvFhyC7Jdc5NmHPcc-14">
+          <mxCell parent="qWvVvFhyC7Jdc5NmHPcc-1" style="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="45" width="152" x="80" y="2000" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Labour Market Analytics" mermaidId="n:N" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Labour Market Analytics" id="qWvVvFhyC7Jdc5NmHPcc-15">
+          <mxCell parent="qWvVvFhyC7Jdc5NmHPcc-1" style="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;labelWidth=120;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="67" width="152" x="330" y="1989" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Administration and Moderation" mermaidId="n:O" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Administration and Moderation" id="qWvVvFhyC7Jdc5NmHPcc-16">
+          <mxCell parent="qWvVvFhyC7Jdc5NmHPcc-1" style="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;labelWidth=120;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="67" width="152" x="263" y="1320" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Partner API Access" mermaidId="n:P" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Partner API Access" id="qWvVvFhyC7Jdc5NmHPcc-17">
+          <mxCell parent="qWvVvFhyC7Jdc5NmHPcc-1" style="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;labelWidth=120;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="67" width="152" x="757" y="1320" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Notification" mermaidId="n:Q" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Notification" id="qWvVvFhyC7Jdc5NmHPcc-18">
+          <mxCell parent="qWvVvFhyC7Jdc5NmHPcc-1" style="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="45" width="152" x="366" y="1121" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Content and Help Center" mermaidId="n:R" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Content and Help Center" id="qWvVvFhyC7Jdc5NmHPcc-19">
+          <mxCell parent="qWvVvFhyC7Jdc5NmHPcc-1" style="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;labelWidth=120;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="67" width="152" x="90" y="1100" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Report Builder" mermaidId="n:S" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Report Builder" id="qWvVvFhyC7Jdc5NmHPcc-20">
+          <mxCell parent="qWvVvFhyC7Jdc5NmHPcc-1" style="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="45" width="152" x="190" y="2180" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="System Performance Monitoring" mermaidId="n:T" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="System Performance Monitoring" id="qWvVvFhyC7Jdc5NmHPcc-21">
+          <mxCell parent="qWvVvFhyC7Jdc5NmHPcc-1" style="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;labelWidth=120;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="87" width="152" x="832" y="1080" as="geometry" />
+          </mxCell>
+        </UserObject>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
